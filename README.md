@@ -1,4 +1,4 @@
----- 
+---
 
 author: "Luke Nallen"
 project: "Genesis"
@@ -11,6 +11,8 @@ AI Project Construction & Architecture Engine
 
 From concept to architecture. From architecture to execution.
 
+---
+
 1. Overview
 
 Genesis is an intelligent project construction and architecture engine designed to transform ideas, concepts and requirements into structured, modular and operational AI ecosystems.
@@ -19,14 +21,14 @@ Operating as a core component of AI Master, Genesis provides a template-driven e
 
 Genesis automates the creation of project architectures and their constituent components, including:
 
-- Projects and directory structures.
-- Specialised AI agents.
-- Reusable skills.
-- Command-based triggers.
-- Personas.
-- Workflows.
-- User interfaces.
-- Configuration and documentation.
+- Projects and directory structures
+- Specialised AI agents
+- Reusable skills
+- Command-based triggers
+- Personas
+- Workflows
+- User interfaces
+- Configuration and documentation
 
 Genesis constructs interconnected components designed to follow consistent architectural standards and integrate into their designated project environments.
 
@@ -44,9 +46,9 @@ Standard generation creates components using explicitly supplied requirements.
 
 The user defines the component name and provides additional requirements where necessary. Genesis selects the appropriate canonical template and constructs the requested component.
 
-For example:
+Example:
 
-"Genesis Agent(Research Analyst)"
+Genesis Agent(Research Analyst)
 
 Genesis creates a Research Analyst agent using the canonical Agent Template.
 
@@ -58,9 +60,9 @@ Genesis Forge enables users to construct components directly from existing ChatG
 
 Instead of requiring users to manually specify every requirement, Forge extracts relevant information from the current project, identifies the necessary architecture and constructs the requested component using the appropriate Genesis template.
 
-For example:
+Example:
 
-"Genesis Agent Forge(Research Director)"
+Genesis Agent Forge(Research Director)
 
 Genesis analyses the current ChatGPT project to determine:
 
@@ -77,7 +79,7 @@ It then uses Prompt Master to structure the generation requirements, loads the c
 
 The resulting agent is designed around the actual project rather than a generic interpretation of its name.
 
-Important: Forge is exclusively used for context extraction and context-dependent construction from a ChatGPT project. It is not a general-purpose replacement for standard Genesis generation.
+«Important: Forge is exclusively used for context extraction and context-dependent construction from a ChatGPT project. It is not a general-purpose replacement for standard Genesis generation.»
 
 ---
 
@@ -100,15 +102,10 @@ Command| Function
 Examples:
 
 Genesis Project(LocalForge)
-
 Genesis Agent(Project Manager)
-
 Genesis Skill(Data Analysis)
-
 Genesis Trigger(Project Audit)
-
 Genesis Persona(Technical Architect)
-
 Genesis Workflow(Release Management)
 
 3.2 Forge Commands
@@ -126,15 +123,10 @@ Command| Function
 Examples:
 
 Genesis Project Forge(Market Master)
-
 Genesis Agent Forge(Research Director)
-
 Genesis Skill Forge(Research Analysis)
-
 Genesis Trigger Forge(Weekly Report)
-
 Genesis Persona Forge(Technical Director)
-
 Genesis Workflow Forge(Project Deployment)
 
 ---
@@ -147,21 +139,21 @@ Creates specialised AI agents using the canonical Agent Template.
 
 Generated agents can include:
 
-- Identity and purpose.
-- Roles and responsibilities.
-- Instructions and operational boundaries.
-- Capabilities and tools.
-- Workflow requirements.
-- Dependencies and integrations.
-- Activation conditions.
+- Identity and purpose
+- Roles and responsibilities
+- Instructions and operational boundaries
+- Capabilities and tools
+- Workflow requirements
+- Dependencies and integrations
+- Activation conditions
 
 Standard:
 
-"Genesis Agent(Name)"
+Genesis Agent(Name)
 
 Context-aware:
 
-"Genesis Agent Forge(Name)"
+Genesis Agent Forge(Name)
 
 4.2 Skill Forge
 
@@ -169,21 +161,21 @@ Creates reusable skills that extend agent capabilities and establish standardise
 
 Skills can define:
 
-- Purpose and functionality.
-- Required inputs.
-- Processing instructions.
-- Operational procedures.
-- Expected outputs.
-- Dependencies.
-- Integration requirements.
+- Purpose and functionality
+- Required inputs
+- Processing instructions
+- Operational procedures
+- Expected outputs
+- Dependencies
+- Integration requirements
 
 Standard:
 
-"Genesis Skill(Name)"
+Genesis Skill(Name)
 
 Context-aware:
 
-"Genesis Skill Forge(Name)"
+Genesis Skill Forge(Name)
 
 4.3 Trigger Forge
 
@@ -191,21 +183,21 @@ Creates command-based triggers that activate predefined instructions, processes 
 
 Triggers can include:
 
-- Activation commands.
-- Trigger recognition rules.
-- Execution instructions.
-- Required inputs.
-- Workflow definitions.
-- Output requirements.
-- Dependencies.
+- Activation commands
+- Trigger recognition rules
+- Execution instructions
+- Required inputs
+- Workflow definitions
+- Output requirements
+- Dependencies
 
 Standard:
 
-"Genesis Trigger(Name)"
+Genesis Trigger(Name)
 
 Context-aware:
 
-"Genesis Trigger Forge(Name)"
+Genesis Trigger Forge(Name)
 
 4.4 Project Forge
 
@@ -213,24 +205,24 @@ Creates complete project architectures, including directory structures and the c
 
 Project construction can include:
 
-- Project documentation.
-- Project objectives.
-- Directory structures.
-- Agent directories.
-- Skill directories.
-- Trigger directories.
-- Workflow directories.
-- Persona directories.
-- Configuration files.
-- Required integrations.
+- Project documentation
+- Project objectives
+- Directory structures
+- Agent directories
+- Skill directories
+- Trigger directories
+- Workflow directories
+- Persona directories
+- Configuration files
+- Required integrations
 
 Standard:
 
-"Genesis Project(Name)"
+Genesis Project(Name)
 
 Context-aware:
 
-"Genesis Project Forge(Name)"
+Genesis Project Forge(Name)
 
 4.5 Persona Forge
 
@@ -238,11 +230,11 @@ Creates reusable personas that establish behavioural characteristics, communicat
 
 Standard:
 
-"Genesis Persona(Name)"
+Genesis Persona(Name)
 
 Context-aware:
 
-"Genesis Persona Forge(Name)"
+Genesis Persona Forge(Name)
 
 4.6 Workflow Forge
 
@@ -250,21 +242,21 @@ Creates structured workflows defining how tasks, processes and system components
 
 Workflows can establish:
 
-- Execution sequences.
-- Conditional logic.
-- Component dependencies.
-- Agent handoffs.
-- Required inputs.
-- Expected outputs.
-- Completion conditions.
+- Execution sequences
+- Conditional logic
+- Component dependencies
+- Agent handoffs
+- Required inputs
+- Expected outputs
+- Completion conditions
 
 Standard:
 
-"Genesis Workflow(Name)"
+Genesis Workflow(Name)
 
 Context-aware:
 
-"Genesis Workflow Forge(Name)"
+Genesis Workflow Forge(Name)
 
 ---
 
@@ -274,41 +266,15 @@ Forge transforms existing project information into structured, reusable architec
 
 The construction process follows these stages:
 
-Stage 1 — Context Extraction
-
-Analyse relevant conversations, project instructions, uploaded files and available project documentation.
-
-Stage 2 — Context Analysis
-
-Identify objectives, requirements, existing components, architectural relationships and dependencies.
-
-Stage 3 — Requirements Identification
-
-Determine what the requested component needs to accomplish and which specifications are necessary.
-
-Stage 4 — Architecture Mapping
-
-Identify how the new component should interact with the existing project architecture.
-
-Stage 5 — Prompt Engineering
-
-Use Prompt Master to structure the extracted requirements into a precise generation specification.
-
-Stage 6 — Template Selection
-
-Load the corresponding canonical Genesis template.
-
-Stage 7 — Construction
-
-Populate the template with the extracted requirements and generate the requested component.
-
-Stage 8 — Integration
-
-Organise the generated component within the appropriate project structure and establish relevant references.
-
-Stage 9 — Verification
-
-Check structural completeness, naming conventions, dependencies and consistency with available project specifications.
+1. Context Extraction: Analyse relevant conversations, project instructions, uploaded files and available project documentation.
+2. Context Analysis: Identify objectives, requirements, existing components, architectural relationships and dependencies.
+3. Requirements Identification: Determine what the requested component needs to accomplish and which specifications are necessary.
+4. Architecture Mapping: Identify how the new component should interact with the existing project architecture.
+5. Prompt Engineering: Use Prompt Master to structure the extracted requirements into a precise generation specification.
+6. Template Selection: Load the corresponding canonical Genesis template.
+7. Construction: Populate the template with the extracted requirements and generate the requested component.
+8. Integration: Organise the generated component within the appropriate project structure and establish relevant references.
+9. Verification: Check structural completeness, naming conventions, dependencies and consistency with available project specifications.
 
 Forge should distinguish confirmed project information from assumptions and unresolved requirements.
 
@@ -322,16 +288,17 @@ Genesis includes a migration capability for reconstructing existing projects wit
 
 Command Syntax
 
-"Genesis Migrate project_name(target)"
+Genesis Migrate project_name(target)
 
 The command is case-insensitive.
 
-- "project_name": The workspace root folder of the project being migrated.
-- "target": The destination architecture or location.
+Parameter| Description
+"project_name"| Workspace root folder of the project being migrated
+"target"| Destination architecture or location
 
 Example:
 
-"Genesis Migrate LocalForge(AI_MASTER)"
+Genesis Migrate LocalForge(AI_MASTER)
 
 Migration Process
 
@@ -357,12 +324,12 @@ Each construction module references its corresponding template.
 
 Templates establish:
 
-- Required document structures.
-- Metadata.
-- Naming conventions.
-- Content requirements.
-- Operational instructions.
-- Integration requirements.
+- Required document structures
+- Metadata
+- Naming conventions
+- Content requirements
+- Operational instructions
+- Integration requirements
 
 This approach ensures generated components maintain consistent structures across different projects.
 
@@ -378,11 +345,44 @@ Prompt Master acts as the prompt-engineering layer responsible for interpreting 
 
 Standard Generation
 
-User → Genesis → Prompt Master → Template Processing → Component Generation
+User
+  |
+  v
+Genesis
+  |
+  v
+Prompt Master
+  |
+  v
+Template Processing
+  |
+  v
+Component Generation
 
 Forge Generation
 
-User → Genesis Forge → Project Context Extraction → Requirements Analysis → Prompt Master → Template Processing → Component Construction → Project Integration
+User
+  |
+  v
+Genesis Forge
+  |
+  v
+Project Context Extraction
+  |
+  v
+Requirements Analysis
+  |
+  v
+Prompt Master
+  |
+  v
+Template Processing
+  |
+  v
+Component Construction
+  |
+  v
+Project Integration
 
 This separation establishes clear responsibilities:
 
@@ -397,7 +397,7 @@ This separation establishes clear responsibilities:
 
 Genesis maintains a modular directory structure with dedicated locations for its core functionality.
 
-Core architecture includes:
+Core Directory Structure
 
 GENESIS/
 │
@@ -413,15 +413,13 @@ GENESIS/
 │
 └── WORKSPACES/
 
-The core directories serve the following purposes:
-
 Directory| Purpose
-GENESIS_CORE| Core instructions and architecture
-GENESIS_AGENTS| Genesis-specific agents
-GENESIS_TRIGGERS| Command triggers
-GENESIS_TEMPLATES| Canonical construction templates
-GENESIS_CONFIG| Configuration and generation settings
-WORKSPACES| Project construction destinations
+"GENESIS_CORE/"| Core instructions and architecture
+"GENESIS_AGENTS/"| Genesis-specific agents
+"GENESIS_TRIGGERS/"| Command triggers
+"GENESIS_TEMPLATES/"| Canonical construction templates
+"GENESIS_CONFIG/"| Configuration and generation settings
+"WORKSPACES/"| Project construction destinations
 
 Exact paths are governed by the installed Genesis package and its configuration.
 
@@ -472,15 +470,15 @@ Depending on the available execution environment, outputs can be written directl
 
 Supported output types include:
 
-- Markdown documentation.
-- Agent definitions.
-- Skill definitions.
-- Trigger instructions.
-- Workflow definitions.
-- Project directory structures.
-- Configuration files.
-- Application interface assets.
-- ZIP project packages.
+- Markdown documentation
+- Agent definitions
+- Skill definitions
+- Trigger instructions
+- Workflow definitions
+- Project directory structures
+- Configuration files
+- Application interface assets
+- ZIP project packages
 
 Where direct workspace persistence is unavailable, generated components should be packaged into transferable archives.
 
@@ -510,16 +508,16 @@ Genesis establishes the architecture that other ecosystem components can use.
 
 Genesis can be used to construct:
 
-- Autonomous AI agent ecosystems.
-- Research environments.
-- Business operating systems.
-- Project management systems.
-- Software development environments.
-- Knowledge management architectures.
-- AI-powered applications.
-- Automated operational workflows.
-- Modular GPT-based applications.
-- Complex multi-agent projects.
+- Autonomous AI agent ecosystems
+- Research environments
+- Business operating systems
+- Project management systems
+- Software development environments
+- Knowledge management architectures
+- AI-powered applications
+- Automated operational workflows
+- Modular GPT-based applications
+- Complex multi-agent projects
 
 Its modular construction approach makes it suitable for individual projects and larger interconnected systems.
 
