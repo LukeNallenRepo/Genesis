@@ -1,0 +1,9 @@
+01_PROJECT_NAME/
+├── 00_Agent_Router/
+├── 00_PROJECT_SUMMARY.md
+├── 00_PURPOSE.md
+├── 01_AGENTS/
+├── 02_TRIGGERS/
+├── 03_WORKFLOWS/
+├── 04_SKILLS/
+└── 05_PERSONAS/
